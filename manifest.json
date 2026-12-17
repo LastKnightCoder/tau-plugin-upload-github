@@ -17,7 +17,7 @@
       "keywords": ["GitHub", "image hosting", "upload"]
     }
   },
-  "version": "0.3.6",
+  "version": "0.3.7",
   "targets": {
     "desktop": {
       "minAppVersion": "0.68.0"
